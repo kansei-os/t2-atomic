@@ -5,7 +5,7 @@ on:
     branches:
       - main
   schedule:
-    - cron: "00 04 * * *" #04:00UTC everyday
+    - cron: "30 03 * * *" #03:30UTC everyday
   #push:
   #  branches:
   #    - main
